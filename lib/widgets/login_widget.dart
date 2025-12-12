@@ -48,7 +48,7 @@ class LoginWidget extends StatelessWidget {
                   borderRadius: BorderRadius.circular(32.0),
                 ),
                 padding: const EdgeInsets.symmetric(vertical: 15),
-                backgroundColor: const Color.fromARGB(255, 58, 191, 253),
+                backgroundColor: Colors.lightBlueAccent,
                 foregroundColor: Colors.white
               ),
               onPressed: () {

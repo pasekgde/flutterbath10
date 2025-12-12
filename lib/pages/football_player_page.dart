@@ -52,7 +52,7 @@ class _FootballPlayerPageState extends State<FootballPlayerPage> {
       ),
       body: ListView.separated(
             padding: const EdgeInsets.all(16.0),
-            separatorBuilder: (_, __) => const SizedBox(height: 8.0),
+            separatorBuilder: (_, _) => const SizedBox(height: 8.0),
             itemCount: footballPlayer.length,
             itemBuilder: (_,index) => FootbalPlayerWidget(
               name: footballPlayer[index]['name']!,
